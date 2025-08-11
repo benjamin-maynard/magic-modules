@@ -1337,6 +1337,10 @@ properties:
                       encryption key. i.e. projects/{project}/locations/{location}/keyRings/{key_ring}/cryptoKeys/{cryptoKey}.
                       See https://cloud.google.com/bigquery/docs/customer-managed-encryption for more information.
                     immutable: true
+              - name: 'projectId'
+                type: string
+                description: |
+                  Optional. The project id of the BigQuery dataset. If not specified, the project will be inferred from the stream resource.
           - name: 'blmtConfig'
             type: NestedObject
             description: 'BigLake Managed Tables configuration for BigQuery streams.'
